@@ -10,4 +10,4 @@ A CS junior planning her winter 2019 CS schedule finds that 330, 340, and 349 co
 * User can see winter and spring 2019 courses
 
 
-The CS curriculum chair fixes the winter conflict between 330, 340, and 349 by moving 340 from 1pm MWF to 2pm.
+The CS curriculum chair fixes the winter conflict between 330, 340, and 349 by moving 340 from 1pm MWF to 2pm. \[in progress]
